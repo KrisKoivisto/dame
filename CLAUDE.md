@@ -80,4 +80,4 @@ He reviews the rules in an app: [The Brain](https://claude.ai/artifact/7WBPB2UPY
 
 ## This project only
 
-Nothing yet.
+- Dame Dolla stays on GitHub Pages at [dame.kriskoivisto.com](https://dame.kriskoivisto.com/), not Netlify (Kris said yes, Dec 8, 2026). It's free and it works. It's the one app on its own route, so don't flag it.
