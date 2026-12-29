@@ -4,7 +4,7 @@
   asc.py team <bundle-id> [name]   print the team id, registering the bundle id first if it is new
   asc.py app <bundle-id>           exit 0 if an App Store Connect app record exists for the bundle id, 3 if not
   asc.py testers <bundle-id> <n>   wait for build n to finish processing, then hand it to every internal TestFlight group
-  asc.py certs                     revoke development certificates earlier cloud builds left behind ("Created via API")
+  asc.py certs                     NOT USED by builds any more, see devcert.py (it would revoke the shared certificate). Revokes development certificates earlier cloud builds left behind ("Created via API")
 """
 import json, os, sys, time, urllib.request, urllib.error, urllib.parse
 import jwt  # PyJWT
