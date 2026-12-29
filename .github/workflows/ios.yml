@@ -69,8 +69,8 @@ jobs:
           npm ci
           python3 tools/build_www.py
           npx cap sync ios
-      - name: Clear signing certificates left by earlier cloud builds
-        run: python3 tools/asc.py certs
+      - name: Signing certificate (one shared by every app, used again each build, so nothing gets revoked)
+        run: python3 tools/devcert.py
       - name: Archive
         run: |
           xcodebuild -version
